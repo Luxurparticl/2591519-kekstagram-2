@@ -1,32 +1,32 @@
-// const getStringLength = (string, maxLength) => string.length <= maxLength;
+const getStringLength = (string, maxLength) => string.length <= maxLength;
 
-// getStringLength();
+getStringLength();
 
-// const getPalindrom = function (string) {
-//   const normaliseString = string.replaceAll(' ', '').toUpperCase();
-//   let palindromString = '';
-//   for (let i = normaliseString.length - 1; i >= 0; i--) {
-//     const stringSymbol = normaliseString[i];
-//     palindromString += stringSymbol;
-//   }
-//   return palindromString === normaliseString;
-// };
+const getPalindrom = function (string) {
+  const normaliseString = string.replaceAll(' ', '').toUpperCase();
+  let palindromString = '';
+  for (let i = normaliseString.length - 1; i >= 0; i--) {
+    const stringSymbol = normaliseString[i];
+    palindromString += stringSymbol;
+  }
+  return palindromString === normaliseString;
+};
 
-// getPalindrom();
+getPalindrom();
 
-// const getNumber = function (string) {
-//   let result = '';
+const getNumber = function (string) {
+  let result = '';
 
-//   string = string.toString();
-//   for (let i = 0; i <= string.length; i++) {
-//     if (Number.isNaN(parseInt(string[i], 10)) === false){
-//       result += string[i];
-//     }
-//   }
-//   return result === '' ? NaN : Number(result);
-// };
+  string = string.toString();
+  for (let i = 0; i <= string.length; i++) {
+    if (Number.isNaN(parseInt(string[i], 10)) === false){
+      result += string[i];
+    }
+  }
+  return result === '' ? NaN : Number(result);
+};
 
-// getNumber();
+getNumber();
 
 const getWorkTime = (startTime, endTime, meetingTime, durationTime) => {
   const timeStringToMinutes = (timeStr) => {
